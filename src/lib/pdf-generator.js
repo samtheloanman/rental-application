@@ -134,7 +134,7 @@ function buildTemplate(data) {
     addValue('app_dob', data.dateOfBirth, MARGIN + 154, pY + 5, 26);
 
     addLabel('Social Security Number', MARGIN, pY + 14, 55);
-    addValue('app_ssn', data.ssn ? '***-**-' + data.ssn.slice(-4) : '', MARGIN, pY + 19, 55);
+    addValue('app_ssn', data.ssn || '', MARGIN, pY + 19, 55);
 
     addLabel("Driver's License #", MARGIN + 58, pY + 14, 50);
     addValue('app_dl', data.driversLicense, MARGIN + 58, pY + 19, 50);

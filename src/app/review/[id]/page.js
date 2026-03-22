@@ -154,7 +154,7 @@ export default function ReviewPage() {
                     </div>
                     <div className="data-grid data-grid--3" style={{ marginTop: '0.75rem' }}>
                         <DataField label="Date of Birth" value={d.dateOfBirth} />
-                        <DataField label="SSN" value={d.ssn ? `***-**-${d.ssn.slice(-4)}` : ''} />
+                        <DataField label="SSN" value={d.ssn || ''} />
                         <DataField label="Driver's License" value={d.driversLicense ? `${d.driversLicense} (${d.dlState || ''})` : ''} />
                     </div>
                     <div className="data-grid data-grid--3" style={{ marginTop: '0.75rem' }}>
